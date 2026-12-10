@@ -13,6 +13,15 @@ Graduando em **Engenharia de Computação** pela **UEFS** e **Técnico em Eletro
 
 ---
 
+## Métricas do GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Enzo-Caua&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de Enzo Cauã" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Enzo-Caua&layout=compact&langs_count=6&hide_border=true&theme=transparent&locale=pt-br&hide=html,scheme,standard%20ml,mathematica,stata,tcl" alt="Linguagens mais utilizadas por Enzo Cauã" height="165" />
+</div>
+
+---
+
 ## Tech Stack
 
 **Linguagens**
@@ -78,15 +87,6 @@ Graduando em **Engenharia de Computação** pela **UEFS** e **Técnico em Eletro
 
 - **[Sistema-de-Controle-de-Elevador](https://github.com/Enzo-Caua/Sistema-de-Controle-de-Elevador)** — `Verilog Estrutural · CPLD MAX II · Quartus Prime`  
   Protótipo em circuito digital de controlador de elevador de 3 andares modelado por Máquinas de Estados Finitos (MEF) e sintetizado em CPLD MAX II, com gestão de chamadas, controle de lotação, travas de segurança e sinalização em displays de 7 segmentos e matriz de LEDs.
-
----
-
-## Métricas do GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Enzo-Caua&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de Enzo Cauã" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enzo-Caua&layout=compact&langs_count=6&hide_border=true&theme=transparent&locale=pt-br&hide=html,scheme,standard%20ml,mathematica,stata,tcl" alt="Linguagens mais utilizadas por Enzo Cauã" height="165" />
-</div>
 
 ---
 
