@@ -10,16 +10,6 @@ Graduando em **Engenharia de Computação** pela **UEFS** e **Técnico em Eletro
 - **Monitoria & Mentoria — UEFS (2024):** monitor voluntário de Algoritmos e Programação e extensionista no Programa de Mentoria em lógica de programação para estudantes do ensino médio e calouros.
 - **Base em Hardware & Indústria:** Técnico em Eletrotécnica pelo **IFBA** (2019–2023) com experiência como estagiário de Manutenção Industrial na **Dass Nordeste** (2023–2024), atuando com eletrônica, automação e sistemas elétricos.
 - **Interesses técnicos:** sistemas embarcados híbridos (HPS–FPGA), sistemas distribuídos e concorrentes, automação industrial e sistemas críticos.
-
----
-
-## Métricas do GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Enzo-Caua&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de Enzo Cauã" height="165" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Enzo-Caua&layout=compact&langs_count=6&hide_border=true&theme=transparent&locale=pt-br&hide=html,scheme,standard%20ml,mathematica,stata,tcl" alt="Linguagens mais utilizadas por Enzo Cauã" height="165" />
-</div>
-
 ---
 
 ## Tech Stack
